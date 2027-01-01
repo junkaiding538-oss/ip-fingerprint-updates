@@ -1,0 +1,27 @@
+{
+  "version": "1.2.0",
+  "notes": "在线更新、删除确认、定位检测",
+  "mac": {
+    "urls": [
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part00",
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part01",
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part02",
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part03",
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part04",
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part05"
+    ],
+    "sha256": "7b75b5a343ce2aeea14d3891c9f2cf6f1c5f5165bc43b362f0315f6ab6199798"
+  },
+  "windows": {
+    "urls": [
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-windows.part00",
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-windows.part01",
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-windows.part02",
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-windows.part03",
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-windows.part04",
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-windows.part05",
+      "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-windows.part06"
+    ],
+    "sha256": "f4c8b68746713703e63d8716c27c93dd848fa22793e73bed2c931caa422728b7"
+  }
+}
