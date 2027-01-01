@@ -1,6 +1,6 @@
 {
-  "version": "1.2.3",
-  "notes": "默认打开 WPK、ip138、百度地图",
+  "version": "1.2.4",
+  "notes": "修立即更新没反应，默认打开 WPK、ip138、百度地图",
   "mac": {
     "urls": [
       "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part00",
@@ -10,7 +10,7 @@
       "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part04",
       "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part05"
     ],
-    "sha256": "09becfb402440b45a2fc5b86e2058da93d0854be58fa2080e57c5c7cf69f1e2a"
+    "sha256": "605d0548321ca93fc88e80f3f23253832d6c6fb638c6d4c00613f4ee3becbc61"
   },
   "windows": {
     "urls": [
@@ -22,6 +22,6 @@
       "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-windows.part05",
       "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-windows.part06"
     ],
-    "sha256": "053c48c22aa866c147bb37b93f41e7c88caeae3c878f59cc2b9a9b3c7149ec59"
+    "sha256": "d3dc4107cd0af095ea31889132bd308dc1df767b759edc7c6c8d7a08dfa47e0c"
   }
 }
