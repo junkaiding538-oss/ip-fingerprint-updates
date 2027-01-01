@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "notes": "默认打开 ip138 查 IP",
+  "version": "1.2.2",
+  "notes": "默认打开 ip138，检查更新防缓存",
   "mac": {
     "urls": [
       "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part00",
@@ -10,7 +10,7 @@
       "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part04",
       "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-mac.part05"
     ],
-    "sha256": "6ab39f67f14bf22d2da599517fad05b7fbd09c485860e975be21d5d4af07a33c"
+    "sha256": "d6b6b683dafea1bb43bbf174f6eb5f8ce66c62275c695ef7652c1430d11f54d9"
   },
   "windows": {
     "urls": [
@@ -22,6 +22,6 @@
       "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-windows.part05",
       "https://raw.githubusercontent.com/junkaiding538-oss/ip-fingerprint-updates/main/ipfp-windows.part06"
     ],
-    "sha256": "2ed2c495ddbaa41fed0164fabc35008c497b80be320a003cfa788cd116a2054e"
+    "sha256": "314d32af1c99ffbb61003aff78f15514eccf126cc9740f614d6a6ccdaf4423b8"
   }
 }
